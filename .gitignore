@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Env
+.env
+venv/
+env/
+venv.bak/
+
+# Django
+*.sqlite3
+media/
+staticfiles/
+*.log
+
+# Migrations (you can keep them if you prefer)
+*/migrations/*.py
+*/migrations/*.pyc
+*/migrations/__pycache__/
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# macOS
+.DS_Store
