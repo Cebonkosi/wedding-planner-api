@@ -42,6 +42,9 @@ INSTALLED_APPS = [
     "corsheaders",
     "accounts",
     "weddings",
+    "guests",
+    "tasks",
+    "vendors",
 ]
 
 MIDDLEWARE = [
