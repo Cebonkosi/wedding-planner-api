@@ -40,11 +40,11 @@ INSTALLED_APPS = [
     "rest_framework",
     "rest_framework.authtoken",
     "corsheaders",
-    "accounts",
-    "weddings",
-    "guests",
-    "tasks",
-    "vendors",
+    "backend.accounts",
+    "backend.weddings",
+    "backend.guests",
+    "backend.tasks",
+    "backend.vendors",
 ]
 
 MIDDLEWARE = [

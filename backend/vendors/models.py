@@ -1,5 +1,5 @@
 from django.db import models
-from weddings.models import Wedding
+from backend.weddings.models import Wedding
 
 class VendorCategory(models.Model):
     name = models.CharField(max_length=100)

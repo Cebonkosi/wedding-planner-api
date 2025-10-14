@@ -1,5 +1,5 @@
 from django.db import models
-from weddings.models import Wedding
+from backend.weddings.models import Wedding
 
 class Task(models.Model):
     wedding = models.ForeignKey(Wedding, on_delete=models.CASCADE, related_name='tasks')

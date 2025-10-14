@@ -19,10 +19,10 @@ from django.urls import path, include
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('api/auth/', include('accounts.urls')),
-    path('api/weddings/', include('weddings.urls')),
-    path('api/guests/', include('guests.urls')),
-    path('api/tasks/', include('tasks.urls')),
-    path('api/vendors/', include('vendors.urls')),
+    path('api/auth/', include('backend.accounts.urls')),
+    path('api/weddings/', include('backend.weddings.urls')),
+    path('api/guests/', include('backend.guests.urls')),
+    path('api/tasks/', include('backend.tasks.urls')),
+    path('api/vendors/', include('backend.vendors.urls')),
 ]
 

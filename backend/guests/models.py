@@ -1,5 +1,5 @@
 from django.db import models
-from weddings.models import Wedding
+from backend.weddings.models import Wedding
 
 class Guest(models.Model):
     RSVP_STATUS_CHOICES = [
